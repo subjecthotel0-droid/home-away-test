@@ -1,0 +1,63 @@
+
+@font-face {
+    font-family: Cursed ;
+    src: url(CursedTimerUlil-Aznm.ttf);
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    margin: 0;
+    background-color: #1B244A ;
+}
+
+h3{
+    font-family: Verdana;
+    font-weight: 700;
+    font-style: bold;
+    font-size: 40px;
+    text-align: center;
+    color : #EEEEEE;
+}
+
+.container {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.score-back{
+    width: 155px;
+    height: 120px;
+    background-color: #080001;
+    border-radius: 5px;
+    font-family: Cursed;
+    margin: auto;
+}
+
+.score-plus{
+    display: flex;
+    justify-content: center;
+
+
+}
+
+.score-plus-one,.score-plus-two,.score-plus-three{
+    width: 45px;
+    height: 45px;
+    background-color: #1B244A ;
+    margin: 24px 7px;
+    color:#9AABD8;                      
+    border: 2px solid #9AABD8;
+    border-radius: 5px;
+    font-family: Cursed;
+}
+
+#score-text-Home,#score-text-Guest{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color:#F94F6D;
+    font-size: 90px;
+    padding-top: 20px;
+    margin:0;
+}
